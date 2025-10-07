@@ -1,0 +1,214 @@
+{
+	"year": 2026,
+	"brand": "Monsini",
+	"products": [
+		{
+			"style": "E40201",
+			"price": "$259.00",
+			"colors": ["TURQUOISE", "NAVY/IVORY", "7 MORE COLORS"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40202",
+			"price": "$259.00",
+			"colors": ["NAVY", "DEEP TEAL"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40203",
+			"price": "$259.00",
+			"colors": ["FUCHSIA", "NAVY", "7 MORE COLORS"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40204",
+			"price": "$275.00",
+			"colors": ["NAVY", "STEEL"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40207",
+			"price": "$259.00",
+			"colors": ["AUBERGINE", "EMERALD", "7 MORE COLORS"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40209",
+			"price": "$259.00",
+			"colors": ["SAPPHIRE", "LIGHT MOCHA", "7 MORE COLORS"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40221",
+			"price": "$259.00",
+			"colors": ["BLACK"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40222",
+			"price": "$279.00",
+			"colors": ["STORMY BLUE/MULTI"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40223",
+			"price": "$279.00",
+			"colors": ["BLACK/FUCHSIA"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40224",
+			"price": "$249.00",
+			"colors": ["BLACK", "NAVY"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40225",
+			"price": "$279.00",
+			"colors": ["SILVER MULTI"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40225-P",
+			"price": "$249.00",
+			"colors": ["NAVY", "7 MORE COLORS"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40226",
+			"price": "$269.00",
+			"colors": ["BLUSH ROSE"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40227",
+			"price": "$279.00",
+			"colors": ["MOCHA", "NAVY"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40228",
+			"price": "$279.00",
+			"colors": ["BLACK"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40229",
+			"price": "$265.00",
+			"colors": ["MOCHA", "AUBERGINE", "7 MORE COLORS"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40230",
+			"price": "$279.00",
+			"colors": ["SILVER MULTI"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40231",
+			"price": "$289.00",
+			"colors": ["ROSE", "NAVY"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40232",
+			"price": "$249.00",
+			"colors": ["PURPLE", "BLACK"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40234",
+			"price": "$225.00",
+			"colors": ["BLACK/SILVER MULTI"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40235",
+			"price": "$239.00",
+			"colors": ["NAVY"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40236",
+			"price": "$259.00",
+			"colors": ["CHAMPAGNE", "BLACK"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40237",
+			"price": "$239.00",
+			"colors": ["NAVY", "SEAFOAM", "EGGPLANT"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40238",
+			"price": "$269.00",
+			"colors": ["BLACK", "7 MORE COLORS"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40239",
+			"price": "$239.00",
+			"colors": ["EMERALD"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		},
+		{
+			"style": "E40240",
+			"price": "$249.00",
+			"colors": ["NAVY", "7 MORE COLORS"],
+			"sizeRange": "8-24",
+			"year": 2026,
+			"images": []
+		}
+	]
+}

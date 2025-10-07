@@ -1,0 +1,182 @@
+{
+	"year": 2026,
+	"brand": "Monsini",
+	"products": [
+		{
+			"style": "B40305",
+			"price": "$499.00",
+			"colors": ["IVORY/SAND", "IVORY/IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40307",
+			"price": "$399.00",
+			"colors": ["IVORY"],
+			"sizeRange": "2-28E4",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40308",
+			"price": "$529.00",
+			"colors": ["IVORY/SAND", "IVORY/IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40310",
+			"price": "$479.00",
+			"colors": ["IVORY", "BLACK"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40314",
+			"price": "$419.00",
+			"colors": ["IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40350",
+			"price": "$479.00",
+			"colors": ["IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40351",
+			"price": "$425.00",
+			"colors": ["IVORY/NUDE"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40352",
+			"price": "$499.00",
+			"colors": ["IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40353",
+			"price": "$499.00",
+			"colors": ["IVORY/SAND", "IVORY/IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40354",
+			"price": "$449.00",
+			"colors": ["IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40355",
+			"price": "$449.00",
+			"colors": ["IVORY/SAND", "IVORY/IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40356",
+			"price": "$459.00",
+			"colors": ["IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40357",
+			"price": "$475.00",
+			"colors": ["IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40358",
+			"price": "$519.00",
+			"colors": ["IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40359",
+			"price": "$439.00",
+			"colors": ["IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40360",
+			"price": "$499.00",
+			"colors": ["IVORY/SAND", "IVORY/IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40361",
+			"price": "$359.00",
+			"colors": ["IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40362",
+			"price": "$419.00",
+			"colors": ["IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40363",
+			"price": "$429.00",
+			"colors": ["IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40364",
+			"price": "$449.00",
+			"colors": ["IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40365",
+			"price": "$599.00",
+			"colors": ["IVORY/SAND", "IVORY/IVORY"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		},
+		{
+			"style": "B40366",
+			"price": "$329.00",
+			"colors": ["IVORY", "BLACK"],
+			"sizeRange": "2-28",
+			"images": [],
+            "year" : "2026"
+		}
+	]
+}

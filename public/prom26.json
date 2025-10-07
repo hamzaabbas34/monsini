@@ -1,0 +1,559 @@
+{
+	"year": 2026,
+	"brand": "Monsini",
+	"products": [
+	{
+		"style": "40006",
+		"price": "CAD 329.00",
+		"colors": ["LILAC", "FUCHSIA"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "40020",
+		"price": "CAD 259.00",
+		"colors": ["BLACK", "MAUVE", "CELADON"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "40035",
+		"price": "CAD 279.00",
+		"colors": ["BLACK", "DEEP RASPBERRY"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50001",
+		"price": "CAD 329.00",
+		"colors": ["YALE BLUE", "TRUE PURPLE"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50002",
+		"price": "CAD 345.00",
+		"colors": ["LILAC/WHITE"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50003",
+		"price": "CAD 355.00",
+		"colors": ["LILAC/WHITE"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50004",
+		"price": "CAD 265.00",
+		"colors": ["ROYAL", "OLIVE"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50005",
+		"price": "CAD 249.00",
+		"colors": ["CRANBERRY", "NAVY"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50007",
+		"price": "CAD 249.00",
+		"colors": ["FUCHSIA", "SKY BLUE"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50008",
+		"price": "CAD 279.00",
+		"colors": ["BLACK"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50010",
+		"price": "CAD 269.00",
+		"colors": ["LANGUID LAVENDER", "BURGUNDY"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50011",
+		"price": "CAD 269.00",
+		"colors": ["CELADON", "TANGERINE", "EGGPLANT"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50012",
+		"price": "CAD 249.00",
+		"colors": ["HOT PINK", "NAVY", "AQUA"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50013",
+		"price": "CAD 285.00",
+		"colors": ["NAVY", "RED"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50014",
+		"price": "CAD 269.00",
+		"colors": ["BLUE", "HOT PINK", "AMETHYST"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50015",
+		"price": "CAD 239.00",
+		"colors": ["BLUEBERRY", "ORANGE"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50016",
+		"price": "CAD 239.00",
+		"colors": ["BLUE/IVORY"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50017",
+		"price": "CAD 249.00",
+		"colors": ["PINK"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50019",
+		"price": "CAD 269.00",
+		"colors": ["EMERALD", "BLACK"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50020",
+		"price": "CAD 249.00",
+		"colors": ["LIGHT BLUE", "VICTORIAN LILAC"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50021",
+		"price": "CAD 279.00",
+		"colors": ["OCEAN", "RED", "PINE"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50022",
+		"price": "CAD 309.00",
+		"colors": ["BLUE/MULTI"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50023",
+		"price": "CAD 295.00",
+		"colors": ["PINK/MULTI"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50024",
+		"price": "CAD 235.00",
+		"colors": ["RED", "ROYAL"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50025",
+		"price": "CAD 269.00",
+		"colors": ["DARK PURPLE", "PINE"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50026",
+		"price": "CAD 275.00",
+		"colors": ["PINK MULTI"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50027",
+		"price": "CAD 279.00",
+		"colors": ["BLUE/IVORY"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50028",
+		"price": "CAD 289.00",
+		"colors": ["TEAL", "PLUM"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50029",
+		"price": "CAD 279.00",
+		"colors": ["PINK", "NAVY"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50031",
+		"price": "CAD 259.00",
+		"colors": ["LILAC", "LIGHT PINK"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50032",
+		"price": "CAD 319.00",
+		"colors": ["LIGHT PERI/PINK", "DOVE GREY/ROSEGOLD"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50033",
+		"price": "CAD 249.00",
+		"colors": ["ROYAL", "DEEP RED"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50034",
+		"price": "CAD 245.00",
+		"colors": ["NAVY", "PINE"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50035",
+		"price": "CAD 315.00",
+		"colors": ["NAVY"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50037",
+		"price": "CAD 319.00",
+		"colors": ["MOCHA"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50038",
+		"price": "CAD 275.00",
+		"colors": ["ROYAL", "WINE"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50039",
+		"price": "CAD 289.00",
+		"colors": ["SILVER", "MIDNIGHT"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50040",
+		"price": "CAD 299.00",
+		"colors": ["VICTORIAN LILAC"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50041",
+		"price": "CAD 239.00",
+		"colors": ["FUCHSIA", "ELECTRIC TEAL"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50043",
+		"price": "CAD 199.00",
+		"colors": ["PINE", "PINK"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50045",
+		"price": "CAD 299.00",
+		"colors": ["PINK", "LIGHT TURQUOISE"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50046",
+		"price": "CAD 279.00",
+		"colors": ["BLACK", "NAVY"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50047",
+		"price": "CAD 235.00",
+		"colors": ["TEAL", "ROYAL"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50048",
+		"price": "CAD 249.00",
+		"colors": ["ROYAL"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50050",
+		"price": "CAD 279.00",
+		"colors": ["LILAC", "AQUA"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50051",
+		"price": "CAD 285.00",
+		"colors": ["MINT", "PINK"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50052",
+		"price": "CAD 309.00",
+		"colors": ["DEEP PERIWINKLE"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50056",
+		"price": "CAD 229.00",
+		"colors": ["EMERALD", "CRANBERRY"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50057",
+		"price": "CAD 315.00",
+		"colors": ["PEAR"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50058",
+		"price": "CAD 249.00",
+		"colors": ["SALMON"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50059",
+		"price": "CAD 279.00",
+		"colors": ["LT BLUE", "LILAC"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50060",
+		"price": "CAD 279.00",
+		"colors": ["YELLOW", "SANGRIA"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50063",
+		"price": "CAD 325.00",
+		"colors": ["BLACK"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50065",
+		"price": "CAD 249.00",
+		"colors": ["WINE", "NAVY"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50066",
+		"price": "CAD 285.00",
+		"colors": ["NAVY"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50067",
+		"price": "CAD 269.00",
+		"colors": ["ELECTRIC LILAC", "PINE"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50068",
+		"price": "CAD 249.00",
+		"colors": ["AQUA", "ROYAL MULTI"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50069",
+		"price": "CAD 289.00",
+		"colors": ["CRANBERRY"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "50070",
+		"price": "CAD 325.00",
+		"colors": ["OCEAN", "FUCHSIA"],
+		"sizeRange": "0-24",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "ME002",
+		"price": "CAD 199.00",
+		"colors": ["EMERALD", "WINE", "ROYAL", "SAGE", "NAVY"],
+		"sizeRange": "0-16",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "ME003",
+		"price": "CAD 199.00",
+		"colors": [
+			"ELECTRIC ROYAL",
+			"ELECTRIC PINE",
+			"ELECTRIC TEAL",
+			"ELECTRIC BLACK",
+			"ELECTRIC FUCHSIA"
+		],
+		"sizeRange": "0-16",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "ME004",
+		"price": "CAD 199.00",
+		"colors": [
+			"ELECTRIC ROYAL",
+			"ELECTRIC PINE",
+			"ELECTRIC TEAL",
+			"ELECTRIC BLACK",
+			"ELECTRIC FUCHSIA"
+		],
+		"sizeRange": "0-16",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "ME006",
+		"price": "CAD 199.00",
+		"colors": [
+			"ELECTRIC ROYAL",
+			"ELECTRIC PINE",
+			"ELECTRIC TEAL",
+			"ELECTRIC BLACK",
+			"ELECTRIC FUCHSIA"
+		],
+		"sizeRange": "0-16",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "ME007",
+		"price": "CAD 199.00",
+		"colors": [
+			"ELECTRIC ROYAL",
+			"ELECTRIC PINE",
+			"ELECTRIC TEAL",
+			"ELECTRIC BLACK",
+			"ELECTRIC FUCHSIA"
+		],
+		"sizeRange": "0-16",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "ME008",
+		"price": "CAD 199.00",
+		"colors": ["EMERALD", "WINE", "ROYAL", "SAGE", "NAVY"],
+		"sizeRange": "0-16",
+		"year": 2026,
+		"images": []
+	},
+	{
+		"style": "ME009",
+		"price": "CAD 199.00",
+		"colors": ["EMERALD", "WINE", "ROYAL", "SAGE", "NAVY"],
+		"sizeRange": "0-16",
+		"year": 2026,
+		"images": []
+	}
+]
+
+}

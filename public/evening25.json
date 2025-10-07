@@ -1,0 +1,94 @@
+{
+  "year": 2025,
+  "brand": "Monsini",
+  "products": [
+    {
+      "style": "E40201",
+      "price": "$249.00",
+      "colors": ["NAVY/IVORY", "NAVY/NAVY", "STEEL", "AUBERGINE"],
+      "sizeRange": "8-24",
+      "year": 2025,
+      "images": []
+    },
+    {
+      "style": "E40202",
+      "price": "$249.00",
+      "colors": ["NAVY", "DEEP TEAL"],
+      "sizeRange": "8-24",
+      "year": 2025,
+      "images": []
+    },
+    {
+      "style": "E40203",
+      "price": "$249.00",
+      "colors": ["NAVY", "TURQUISE", "FUCHSIA", "LIGHT MOCHA"],
+      "sizeRange": "8-24",
+      "year": 2025,
+      "images": []
+    },
+    {
+      "style": "E40204",
+      "price": "$265.00",
+      "colors": ["NAVY", "DUSTY BLUSH"],
+      "sizeRange": "8-24",
+      "year": 2025,
+      "images": []
+    },
+    {
+      "style": "E40205",
+      "price": "$249.00",
+      "colors": ["RED", "STEEL BLUE"],
+      "sizeRange": "8-24",
+      "year": 2025,
+      "images": []
+    },
+    {
+      "style": "E40206",
+      "price": "$269.00",
+      "colors": ["BLACK", "WEDGE WOOD BLUE"],
+      "sizeRange": "8-24",
+      "year": 2025,
+      "images": []
+    },
+    {
+      "style": "E40207",
+      "price": "$249.00",
+      "colors": ["EMERALD", "AUBERGINE"],
+      "sizeRange": "8-24",
+      "year": 2025,
+      "images": []
+    },
+    {
+      "style": "E40208",
+      "price": "$275.00",
+      "colors": ["STEEL BLUE", "RASPBERRY"],
+      "sizeRange": "8-24",
+      "year": 2025,
+      "images": []
+    },
+    {
+      "style": "E40209",
+      "price": "$249.00",
+      "colors": ["SAPPHIRE", "TURQUOISE", "LIGHT MOCHA"],
+      "sizeRange": "8-24",
+      "year": 2025,
+      "images": []
+    },
+    {
+      "style": "E40210",
+      "price": "$249.00",
+      "colors": ["NAVY/IVORY", "NAVY/NAVY", "FUCHSIA/FUCHSIA", "MOCHA/MOCHA"],
+      "sizeRange": "8-24",
+      "year": 2025,
+      "images": []
+    },
+    {
+      "style": "E40211",
+      "price": "$239.00",
+      "colors": ["ROYAL/ROYAL", "PLUM", "MIDNIGHT"],
+      "sizeRange": "8-24",
+      "year": 2025,
+      "images": []
+    }
+  ]
+}

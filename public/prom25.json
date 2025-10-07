@@ -1,0 +1,246 @@
+{
+	"year": 2025,
+	"brand": "Monsini",
+	"products": [
+		{
+			"year": 2025,
+			"style": "40001",
+			"price": "$299.00",
+			"colors": ["LILAC/MULTI"],
+			"sizeRange": "0-24",
+			"images": [
+				"https://uc74e5886dcf09bdbcf542d05d4a.previews.dropboxusercontent.com/p/thumb/ACx8MBT8sIPzJe8cGl_7EKU3CPxgwgu4QX_dXxPMsBleiBIBhpft98Da578ynj0hpyVv4-yPUd11YCNrtgvS7WHaIvirUTKGtOypI-QJzEL93Wz2Bac147gvOvko5qITE1qI3WbhnA72eiz-Y6VPIShUnVWgYHevpiPExfhEC60NI4G75jdfTJDFMji4KNphP3pS7jHloEduDeQNQcGjCWwMOIuIyuAZ_XylmnHnAzl_1XOyX8WuVWrqEY8xWTr1Yd4MheNR2LdLCeOLdqp9w6sCMnqSQV59whrkQ8q-r4bJj1TBjxbAmUzyoi0mQ4M8R79veoE-nJY_AmWfbuiWvsIDfxaJAx920qCqer82_r2PsQ/p.jpeg",
+				"https://uc0efe2abf83fbdaa483e8d73788.previews.dropboxusercontent.com/p/thumb/ACyMP8xI5nEPCFDn5gxWmEbCq7fXX9p8Q2FTP7qCWUQfZA3_svKV2TJ_MCaX-_bBSTwiDM5RwOkELfnmpqoiPpX-oCJUnRdCidFMrgRupsgWIqQpa-Cp0v9hdq2p875TZa0vUibfRq0VQjnbfuM4RF3vGF_-ZC1OhIzzhPsM5R7aJQCR7VzYpqtqb_0XBxipMnwdK05p8to7WkyrLCiJ0ZyklVtXtrMjxHgf5Q3s253BK52BTErXKdiUWISA3JHSYwkcuAVvgV_NpgIwKa-Zpgs7mCwHqiqEa9R--II9TZy1XNIQYeE5B_2b7Y2XUbR-iWtxJXQjsQjnrR55Vm9slWcxkF7_95MzVZg-EPMYZCkrUg/p.jpeg",
+				"https://ucb9c4f29217f4e817d564e84aeb.previews.dropboxusercontent.com/p/thumb/ACwMd-6S_ea1hnoyxGepKRltkJgftqDAHiMsikuEbZNTKWrpvmB7Btn-rA_gemJ5ZXO7HvMT7DsSNxBV9qfatZ4bt61k7cQl-nme4OqEo-HbAFqDoNq1qO_HE1grLI-t7CxfqhTgD626gn8t6Pl3MuQOzA07BdtWH-t6JSBES5OHd3nG9vLPIldJ2Fa3LJtmUXCuJh4yZVyN77VS0YJxljPCTBbG8KqelyDbNQwq-hv4AAaCImwt9F36ef1h-BcSSAgx6RyMpIFFFwVNdOQyoWjl2AvmDJ480fLImUi_XiLWvgvX8okkINRCtMlH3a5OgE9TcqepjCfMW6qcfmzkMf7UolxiUZM2GgDPPKwEbzjyCg/p.jpeg"
+			]
+		},
+		{
+			"year": 2025,
+			"style": "40002",
+			"price": "$299.00",
+			"colors": ["MAGENTA"],
+			"sizeRange": "0-24",
+			"images": [
+				"https://uc6eed792a3df15cecc5dc02c736.previews.dropboxusercontent.com/p/thumb/ACwB_uOEUCVj5JzlY4nMliy0mAgIya6r0fyLS1Z2ePDvva3OSWSeUjjdWngM7myIlE2h_aqwz1vBNrAz8en3JUyyhfsqTXgEiG615jmBRszwCDW085nG2BXTVdoW7s4onhfOKtQd7lgjS_bks0J6Zy4CFxhW0cF7nozcj20Mph0yXyNKXBpojPdwV6omdmEdo8NZY_64WzxW0j-xXbXIeLmP418Smnn8ULJyBnXYq4_IIkpPAyO5EkUOCHj1xW7yWkyQONuyLuHpYQWJtjo_zV0KOy8Fw19oUlYZHzNZxNXsN-dIw03cTIyRTnGXu7TcEr1hKM6FuAwXd53uc-rAawrEZFiYs2nGAXQCiaUJrSlIvg/p.jpeg",
+				"http://uc1d25d281c9194ef77ca32cac50.previews.dropboxusercontent.com/p/thumb/ACxuoH4mH9GwIqIWF6gubNLnak434KmK4Sbvj-Whco4KrPt_2b-xTPHKQqyDwBCU9FK_7zTVdgSMP2O9xds0re92ElbwZvqFvNIY0XfEpvBbR6M-VrjEpaz3Z22Tn5QcLTqTjBjChtswbTA6SfZSoW2gPLF87zt_CyIRR5sYbFU4kjItQrmHfg3XkfjqlmznD2pzIVcp8ynF-rLEASd1o8H07-gTKUaLzEQ4bcsh3AtXRpunU4NQ30jaFghMh5r3r74Ggp-RCLlxwcNTfL4NiDDrqBdKfItWexYmllxaykjiNuHZCe-zv-Bb0j3xS9Mkhvs7mT6IGyKgK7zB12cyscjgpz2h8DwvV9ceCpwh9cNs5g/p.jpeg"
+			]
+		},
+		{
+			"year": 2025,
+			"style": "40003",
+			"price": "$319.00",
+			"colors": ["CHAMPAGNE ROSE"],
+			"sizeRange": "0-24",
+			"images": [
+				"http://uc1ee55602322e11dea9d0bef74d.previews.dropboxusercontent.com/p/thumb/ACzct63hv2xp-zI9XuQnssXLqs9Rq7w4clYJ26-0SXi2XX6bdfK4y9EwAohTcMZFjcI6p0zJNuSVP0IIOJ8yBgHCJGYdBsDR6o3ZDI6OAunIVCr8y-P_LfOrmWgoBhelN9uM-D2LRQJE0g6OobaT-Bqm4zsuf5vJBIO3F272glZvwichiRBz01rEi11g6sy7-fQb_F9ZEOrSCKEO7Y4ySOh6_WUmIVa3UdJYzPACkrJld7RMVup6tZlRHkFMth91gVXQEd7iluO4STmdMN3YZ-gBh3ihaIDfJNkcAcEeUD2kRBDHn2iANh59GsDkP_eKzfi2q6Kncp1aAfTXpO52-k-uloN0uoiOlxCMSmPesLTDBQ/p.jpeg",
+				"https://uc1e0e4d05c1fc8c2d2b41cccf09.previews.dropboxusercontent.com/p/thumb/ACyx2j59i0DfK2CZJn6Jzr__yo4pFMZZ97PpDhRWwXYBFIp-2SHT2HL8cl0_GtCAfcdTpSWZnNHPTsSjoSqrwXm2GPjU-7iKOVW4mTfJCxOImI7SXMU-b3Mz_uM7JfhcDnZEsqRhto8BrHHzGMInwBcuBvRxdND5l3GIwQKuLikWWlU3jcQE6sD5xFPvVXgV4MPud5oKi4d0koabzIxE7l10YDDe3_R1gaY1fdI0Up1PRjDEmUVebtLKMhN_Tqx3lfaUjJKBhPG4JaN0lh6CDC-N1hTuPcCJ0doA6LAGS_OrlGX_6Nv4W22DF1S55F6dRCcbtbVtgkQeE7noZEAflNIie-KEl5OIPiuGDNlo7eb6-g/p.jpeg"
+			]
+		},
+		{
+			"year": 2025,
+			"style": "40004",
+			"price": "$275.00",
+			"colors": ["LILAC/MULTI", "PINK/MULTI"],
+			"sizeRange": "0-24",
+			"images": [
+				"https://uc015f20e639606e7761377aa04a.previews.dropboxusercontent.com/p/thumb/ACzkDrYfyWS5T_jd6-5CfKyz2jbx8IyshvO7-ZcItmiQQF3ui3gNCijMBULlhsHLvCbR4bUe2oZ7xaK2AKZvH7_3i9pmBRk5PlKEAk_s3mzwcGpiH_vNy0TQjtpgYogqUO8GGbU2PWbgFsCODJELY-n8Bb27voCgD_Zl-c7Wj_mBvCS7n64h3MON69uRX6-eHqeCVGbT1EBUkz6D-y-BfrSMYwyu3nrRgQIyzUvac0eCQWSBxbHIR_ieD4fdzsyZ-M05Ct0AWRsyZmO5hu6xlBETMYgCpNT8bcwz4gjerTgfEa3GliZ8ilpiXUFI33347OOEtDWT-RgqVU4Qd8UpLKHwi77rIDSi1n4VWcC5JZkWnA/p.jpeg",
+				"https://uc670b858c83e0f208022fc85abf.previews.dropboxusercontent.com/p/thumb/ACxv2G4t7XywBttPQzrlZh2SiUEv0KJPkx4NuvLd9qP45gK2MQpkA1oTaSrHW0CMI_MdVgb-NkCCKGxEWCVzS0NQIkjsAiMTJ105ytfgdZrHACSfCLF_gEK9QLuKJXyNmB5Rq_zWZjul6gRnE3iXTspQZJjIDGUcDgkm2goOCSTzQlofpnh0zpCgvvSt5XWpqpcrZIwZxRRv_mT7OlrTJj1lGW4qAYs7r6k2CMUvbeVrhptuGC3AEM3CMQdj_KtRsVi4HSJaxrUPfFfnRq1sAQZ-VIisiLT7LBcQZYnj2vq34ng98j_-c3OLtQ2NAzZch8xrgSSKuxx08ZDgn04rsRd4yKFgz9oLih6RsoznxQzTeA/p.jpeg"
+			]
+		},
+		{
+			"year": 2025,
+			"style": "40005",
+			"price": "$299.00",
+			"colors": ["BLACK", "STEEL BLUE"],
+			"sizeRange": "0-24",
+			"images": [
+				"https://uc7063a9c92b6186ffffbfcd60cc.previews.dropboxusercontent.com/p/thumb/ACw4BvymUZegZqFtSo4vz0o4mLZF21wVvNTgTJvK_wQDAZ8UT0KHgRVg_FMNdzAe2Hw7bEgg72SfpRqNEmlNU6KSUooU9PTYia0o-ctxekSUWkLKgNVeNkUjSWRUG9zm-RyZKlqFrkEa9jXWnCY-mQ4_CAHCz3WH_G-b6qguphH2ofvhHgL5RzdfBsqBDWNYVGfujtFvOagsywzoKs--hvdhufjdEdBqh11eaWFjA1d5Ekn-EIDyh33s2EOKIMrFYI8zS_W_jTq-RScL0Dl61dclpIR7CyiyjcFi4cEdIXaYSeXDvEmW0DpFwFrD9SsE0HZe00O4WrUr-LQpPDlV845D3kiavGaC_DdF8pofNZZ-Cw/p.jpeg",
+				"https://uca4610150c12840c9e7e78c8ed9.previews.dropboxusercontent.com/p/thumb/ACwCrCdtN2nvU5NrtRJMBrTwS5c6lvvQT1pJFxVA8kq-nRujnxrcfg7X1TQZhTBGMOw5grAylok2ZwDdm8fc6nPGU88XZ_HiC-TvyOPpE8COekXgOuV3iXH1d3ctdCKLk1HnTooda4loeLPxSPzavxtt4iRbFS19a91cDCAQx77pwV0RzNUI1gXLkOIonEw8UYozIqLURof6ZQ75FPx2Wk24KtCq9wjyXHSSTH207LB66lSw0v0-e5X_-QojyfP83zedZwpVB348G77ruTMnLqvjd0aCVCtOdTmQVkX28c2RW2EqZvZQUQ-zmxwIB4zXux2gVTDy6r_uDnZPT0c9OFHgiH_dpEG992cCXCBjW7IFHw/p.jpeg",
+				"https://uc37eaab483a2804cdede8c33dc4.previews.dropboxusercontent.com/p/thumb/ACw-KiyYTZuFzdEsEaF9fR6Lt6dLUOh9Z3UeZ4Zhz6I9i5AW5y5B8ZqsxKVavjodMn9GSDYBN165b1ZXXDEQAhRY98EpBIKKeHyw_8Fz46AjLyuBqd08mesSF4CNZT1WRXr-fkMw7Iu3-UuznaSYREvbr0-g_kvI_naDVVOLIVzB3CuggM_fzI7JqPXDNtAkYiX1Lsm4bp_LCL5zgcMjYb_kXTPpxeGK_hByd9JDx8-ZuUVUqlwq8eoI3I5NUAJ6rPzzrIFO3bq6gxisQgkBa88OV8lXB07jfxOdZgNav0h7MTnKVAhEwr-gnA-5ppH5yl_J_6V0A2C3vxNvDqolh-7MIFjzlYSJN2zDmKodSYKT6QKiveo0cn-4ze5B7jAe8OE8F4X-Rts11hTaC96cwmtXXU0kPmB9MdYwbUWm4IOEUQLQ6MwNAAbTIEwKuszHYxglONdfzSbv09AAdLu2z4h1uDZLDK4ln2NoMdCCWpBhIdVuVxHIUI2nI9qDI4ZwU2agJpUKoZ4haJ731LysgDcrTs_KUSZspWbIzvyVKP3A-WLlbzuw4zow31DsPkNaQMWSyfiaX0qYgkxdG5cMgUooetiXzfxA-2nCoNPk25mUsh2hjetgVuaaYu-m6iHMPIecA1ueGUr8iWkauKLGONaRyYdBMVUvYY5Zwpme2Nf5kAT8K8n6SgpEj_uJPvB_5Zt2TCkyV_cwXufbSaC4cEiQ-GmloyqXTVI3Qr1FiaC7lWXC0CdF825wvYShyu7VnUuvIW7Rr1ihcHGQEeckcWDr/p.jpeg"
+			]
+		},
+		{
+			"year": 2025,
+			"style": "40006",
+			"price": "$299.00",
+			"colors": ["FUCHSIA", "MAUVE"],
+			"sizeRange": "0-24",
+			"images": [
+				"https://uc66ccb54554c0bbce84911fff69.previews.dropboxusercontent.com/p/thumb/ACx7L6OKj8STuRQHftmPi0cnvMbgMd2r4BTZV4x-Edhyyt06xvt8sBwtFo_iafsSilLDLXmy_YT3lT6nc_V4yGZw0-rCOr-QMYBiOM0iXv-0qv2sWrnTD6NNOyM26pyb08BGGNLRd1KVd7oXKnRNq-sXm04TH7pKDb1r1QE2JnkegtSvBdK8olbQ44Ek26UiQ2DtJtBFybhdEOUWAdbzOKVHuWaMFL81UiS4j1HxAxzBWA_j0Q6v7as-KeoFh-iex4KGMEKmtL0NAmaoRNANl20W3n5u3wtpAEjzaRNYl17XGPTVwjYuHQH1J8QMfTGHzo27sVVvi1kiutczgNII6AdmAnym56Zp3vPMFKninTyYGg/p.jpeg",
+				"https://uc66ccb54554c0bbce84911fff69.previews.dropboxusercontent.com/p/thumb/ACzsLhrYQ-30ZzVIK5Z-YJbExrHUVtypy_PYqaEhy-lhX1TnxY1zpRTNaKxVB-5csNjmUYbgpGRyAqGAsgK5rZfnKUEMDIfi2GwGsI9XUvcBGyIDZA-0u4dMD9MqTxfSJJKZYs59lov2imbRdXrzunr6ZsqXvrxAj3XE_U7_nWmgYlYF5QjfDbBa4wtNlubMayXeeIYf6ihTyCGcWsbr9sxlqp5ZM8LwT1gJk3dgJE0f62CW_n9HKY15AQOEuhWBypzM2T2E9Y6VpeLQMPt-8rdkxBjhST5Pj7wX3SD92_HtjlhAUmXssLLCM-ARIEQqjbRCmCgQtAr0tyKC-geiO2pFCptW9EuRTaX-PC09jMQk7Q/p.jpeg",
+				"https://uc027c4ec29cbdaa7ecd361be19f.previews.dropboxusercontent.com/p/thumb/ACxcGyki_hgWUq0h8voSGBf-MzZYhvqD9yjW_24xQ20VGMmttU46M43H97Y717iJbFjb7Gih2Ev7BMtN3JVQXuDdLaz8ipI4wRWIRebZfcmZde5vEMwGMgkL-TPPsi9_2NaoIYAWqiWhxifqNXu2-hgBMyXdEbnTsmfv9avCZRMhE1yA9GO2-lCSU3KZJ2CXon3taHlpupDYTSZQVzyyiA-kPG9sgNORhXJDoE8rQt7CMn_WeC8NNJ016HPD5hr43MmPZi2UpLTTh0bcZZc-TSTr6CXfqE2KOPdIkf4VCuA8Ip4ic0ytOZ_8k6X2rQHYQ9e1o33qffO3aB1rb1QflCRSyOZBRKHTLzZxsEUBTIFX6Q/p.jpeg",
+				"https://uc6776425eb3bc08a80b185bdb0c.previews.dropboxusercontent.com/p/thumb/ACxltv0_aj0wQclCHqi-p4fLIXTScZ3n16zN76Zz9VpNZRU1q1tpxiLVB_n0mv_wWAh5lhmjmXLysoCtDp4FycL6OB_j9WFIM_YDOx0HGBR7j_6CLiGE1qPggIvuj9_KeUAVouHGUvm1yAoIQmg7jEY71py3d7Wsl_KLEYII-60CwunNtYoXnwJunEHC8JxsMxkeshXrZbBd3zocZmGo1uVqg1V-Sk7hyJxCmyExR5Zimz5GlU1PMZZYHM31oBLmtZBrQrvkZvFkS2QFXhILzJ9XbZsyROId5ziYl1gP4jmxbKXES7zw_KRGlgsx3MQcljaieDt4MmxJCHGRI4fe9O8uSzP7Q9_ngSW6b6QJ1_ESSg/p.jpeg"
+			]
+		},
+		{
+			"year": 2025,
+			"style": "40007",
+			"price": "$259.00",
+			"colors": ["GREEN/MULTI"],
+			"sizeRange": "0-24",
+			"images": [
+				"https://ucd4debd8d551febf55c30796658.previews.dropboxusercontent.com/p/thumb/ACz0Wqqwp2JsDPs2JQt2s_Y1RGMSwCtt2Lw3JeIy9y8YBy2Jzu76s_WuxrxQCcQg6lxK3yzkwo84kVq82FqnHH1dIgKC-l0XnAFj7xuIynIN9qXuImmQGxhuEgCMbdUP7THMjOL0by3HaaATnGAI0aM8zc_wz4tiGnqew1Fvx3dUnfKGTDS-fPsEBpx5q1a02Ww2ZMKbhNRIEAPciDBgoHDiqdjpv2JBM5Jiu1XUi3PNstcrMchx2hnNv2-FdbCJXUw6uRkQWkX2STxQVG7ZK6x1wh_CxEoseV5o7AhN4QT2gNPCP8JS2gfFiQMG4dk8XWpbDk03q__tIA5ESDZwRfjlWXudWj-qie1SNG_U4Xo9FA/p.jpeg",
+				"https://ucab274a3cc20d8db1bb3ccddb84.previews.dropboxusercontent.com/p/thumb/ACzaWYA2vjeIqvz7SPc8f9uZ1WHq4tc4BN7sR_mInRd72lS9GsgKE6pDk54FDDj9aNRKskIDOHOhbXE9fYXSgv9UjwosSrTVnVekHJjKgGdQel2_Cnjz77-9WQ-taNRu03WsQAPAEFCbBCEgYXHrs620WsjkgoeNF3fmuyioGUMZ4KgRcmQHfKX9qyen-xtS6wuMt3dWtalZynh9tZDDHUAF6W9igQUnKJ_rhHSRTjmCoZVatG5lzN4vmrJmR2EggQitG4SIGtoBnSSoo4dspk90eBMjtjWzf1a4nRxdL_FlXBPv0T83ReAq9v_KlftuAzDLukTUGSRMVgLA43OOeZcE9hf7S-Ygd7YMH4pHGwecyg/p.jpeg"
+			]
+		},
+		{
+			"year": 2025,
+			"style": "40008",
+			"price": "$269.00",
+			"colors": ["PURPLE PRINT"],
+			"sizeRange": "0-24",
+			"images": [
+				"https://uc63a96c9c64c04c8f7148a0f8fd.previews.dropboxusercontent.com/p/thumb/ACwpGtSTiz2V8QfI5P4YKj65IBYztjbxJF6ayC0VEYsDChf0TRrBk8fOK6kzAZenX2BO2jz65JxkuZri08eYc-yS-tEnbHP665LZoui5lAFP47afFq65tMU5Hl7kM8G-YaMXH6HtQ_GVLUyoUW_JLm-K-HrfneAE9jkygh6kpwFCl28JA_Vhh_sbhPmbO6UNadPX13eJ3MLjJ0iEjPWbxq8PfRDYS6tZdwqzfRIA_PtQ6nFKZ2ht-6f-TM7f5K9A4GkFOEq8ZiJLxXxk1sGpcZ2sG1dY9x14MHzQ1CM-cn5gWjGdL4mvFK-3LUHoVSKaVffQxyTUgxUS90neKFo0p3fLncf0IjARpHAxxoir9UYinw/p.jpeg",
+				"https://ucbce0704befb5acbc125b94c9ad.previews.dropboxusercontent.com/p/thumb/ACxSt51cMMN2NQa8cYYpZhw8zTEblf9l7URFZmMmbGI5mqd0BpjeKEKOZJlNxL8ZCdr7AGsy1daB5EKnEr6B5mkySFJF__f5908cGeoXurHsrPmftI9dE8eOAv8MDpJf6q7YlfMp-rm8TD8U4uORqDuO4yWlvmnFv0YfxqG9fJgoQbcl1RV6D7SdzsxlF6FctYbuKryIaH75DdFvIXrs3iwXwE6O8G4EJOMPnz5Rsml6tsy1O5dPt7z2VHc3qGdKtod5IpWMImSjk24G0vtbRDvMPEJcu0dc9bGNiYwkEPF8UFydHmRK8dnhtYf2KKgxH1fhXHoPf4WujP9cCT9NuInZPxpmQqNZgzPF89S0R_m9cg/p.jpeg"
+			]
+		},
+		{
+			"year": 2025,
+			"style": "40009",
+			"price": "$309.00",
+			"colors": ["NAVY"],
+			"sizeRange": "0-24",
+			"images": [
+				"https://ucd4f457f1abf7ed34fdbdd2aa54.previews.dropboxusercontent.com/p/thumb/ACwU0MDSINNr2riwPjsA9oi6GNNUnLfcnWihHty4y3p8gxyypOlX9V382NdLc68nbtBHHhx-SMk8b3vC-X7vzCR5eq7sUtVnoPytgNjLShYT_hGvXjVVprWYxSJYAjoSkBNWVcYNd7GmApmLtDgzWrumGdSdGxIvr9FrPcasohHDhqGqZkRhkBucOqCqUYk5M2pcbFaL3Q7CxDv711DXr4LEns4HD0uz_nVqy9CJorYsrThfSsxsZ-cGLrGiLRhzPt_3pjFgVZ05OakD0QGJ5P6sLT-EF3w9XaEMdqfCOQdjLA-8HFGMPdoTs8GcbzmDqHYEuxbASKWaqf3XwcGwOW4cDN7r3zB28PelTrFww0ipFg/p.jpeg",
+				"https://uc56331e90a608629d950fe608a8.previews.dropboxusercontent.com/p/thumb/ACypBCuBuW69Mlj6urACg6hHjYQM-c2VRa4nEM5B-IW5t_TZf27sgirzMVGN7NQ0c16nHtCmh84ZF5g8-WMjq9Pi0aTpRdQNJBPCn4uy7lKsO4SHHy48b3tOLYqvVth7P7UQJueOZg39XHVat5SeRLAqToGl8lpMhGcjZth2KIVRlUHYCiMoPElrzQ4BwdMX26CRAaSngclTF9Et3wCSX-dtzemZcYAYNcGN8fczc8GY8-L5Dmxo5B-6B5hx711jpHgrRu8mlzSfeWjVhjcDSOYTtPbjppVCOb57lvRW-wIxVt-3EnQD0kT2RqTkE-A9-Y8dvAGL8EVdo359zfenUCJZiR2MfcAwHpJxgt4WRWga4g/p.jpeg"
+			]
+		},
+		{
+			"year": 2025,
+			"style": "40011",
+			"price": "$269.00",
+			"colors": ["MISTY PINK", "STEEL BLUE"],
+			"sizeRange": "0-24",
+			"images": [
+				"https://ucb6d505fd26d1b2a4846bdd3457.previews.dropboxusercontent.com/p/thumb/ACxKT9vzIt1dh0ZN7p5ebpG0uqr8g_KJdL1i9_BL-PIBHD4-gpZ_dAyqeojSizOHvCENqfsWoqKX37sArC2iAc5706ryz0659SeQEBLWq1tIzTg39O_tBZWEz-6bn_KMFpLeKtXMu7SnWIc55OZOivxkqcpH6VKCfOJZ39yIV6VlS699mpySirymZFB03FK5Jdp3jtQofPGv6psT5fF-Q9Et1C_-RBYMmR4cqAvUQ1ruvZxuOKsM4R2XraJ9U22gMlNW2v71vWj0leqinN7fnktbw4au4RTkyUQ3TLs1EtWfHyUq4KNVtpypq4DkfasBTlbtcsHAUY_7sO1oaEUUhgqVh5WsWmUTdWjECpgthraPgA/p.jpeg",
+				"https://ucfb19863c809a8d180312197cfd.previews.dropboxusercontent.com/p/thumb/ACyjmk0DYdYQE_tv-LiOw9bUa2C01BDf-UBWCaiDPx1mPtqStkABPRjQwBMIz9rEPfDXDSAo03rHUeusT3HXFd2lFRvVEI5dqMMOQJndMfZymOWhTNWnmeNInwqsJA8TksY6BqCvZGqyLJayTsIFATlA_YNaUSJl_Q2FL2ZHvRSqdK2xiX420PSwr_7MyNxxg89zE_n7LfvYxKrn0bZVJjUErM7_aGa4lLUn-DGVza4DbzrkLugRq-cZY98UKyUpVMcHuMU5aM2C6bm-Yo7fU-DJlLMAEG7puELla0w7UkqzFCcI2jSWxMACzy_g08pn2C4Jq0c1hLXafm_nBHIlTj6kDDnls4C-GWotMz0rwKJAdA/p.jpeg",
+				"https://ucaeb8fb0df873a6a37398239771.previews.dropboxusercontent.com/p/thumb/ACwQIVyDLJmuQWxf637FATmthYUjamIcX6ZKad5ZPQJop01-xVTlYoLph6xEd0zPTHm3p4O8ejVWfMHj0TL_XLQbK5GrGVwS9KbajvQFEBe4CPONFbu9wMAKeYIpQybewbyLIqr6dhtnKuWQiN1eNOQP90S90j4TLQPnXSPmNZvp-fkHxw8TSwgF1G2V3GhVprseFN2UqYFRrPzAk4_HscERojQU7ZlDlaZAy6G3lCoAm44G7rXF1mNe4XgATwSAicQEWoXd3T6lXtBYlk-0LMVlQMZQ6CSw_jS03RYa8CyZ01GTpe3L_hJ9lSofsch51hAdmgi8n4ddv-h0VsUja_IKgp3T-sHUQY5EAW2DoM42Zg/p.jpeg",
+				"https://ucd3d3d6eb66c73a2fe7538fa0a9.previews.dropboxusercontent.com/p/thumb/ACyx2OZ3d7chRnDZcaOOWwnL0dVqFdkbEvmN5ZaV44ab_ZFaG2NCeRgezp7J7jUc29frf1zYqS8V3B7lnEJKWmwQQW-18fw0FkPFZ5EbBV_WPccHOtJRh0lWeC0Ofz_u8M9MIKhDKenXKKGocYfx4jhgJAsswyH5PgEGCe5bnvEsWNtpYAENVBmqxU7FMZodi_30o92-nk-8VJdlw3Wg_MMeKBO_GVs8HaPaS4NrYC9FnqcDJcpdTNgeb36PPFP7xFbgVjdkfysP2bP-QTS_YEFRYvHvI25S-7-MKwXASZswBqjQmu-oAr-eCxWqqLObobd4Sn94XjviunnngcRj_ZAwiiPUBma0gqYllt1IrKdpgw/p.jpeg",
+				"https://uc774d77d3f03a7f3e4516eaecca.previews.dropboxusercontent.com/p/thumb/ACyB0uf56qJwuVs9tSrXReUUjQe5EMc82Hi7VjIJiGcjh9LDqzakP1m7WD7ZV-REuKVTSGf7VkwP9jm9qIPKfKIwRKcwMs_do8IRLF6TqTOQoGMeSZtgjlcsJc-zXtt6s2MK2avEcfNOGtQ05fLnvX6fzImsX6OvyGnsVjvySz1LLsXLbct2ewHhdDPlfNbz9hdqUv1suqcjJEeAn8pdgTFmoGBNWmyIacOKH72NC0vePyfjkk41Jx7Q9RvE7B6EVT4JqDieDwWaKUiFWByjcQupAfcfZ3HXeGpNwBcFZ6Rh3Dhkcps2IX7HZk139gcMiaSqpg5BlTt82dFvjgohyH07wW0kafoPdfqvM0DvqZfqww/p.jpeg"
+			]
+		},
+		{
+			"year": 2025,
+			"style": "40013",
+			"price": "$289.00",
+			"colors": ["SKY BLUE", "PINE"],
+			"sizeRange": "0-24",
+			"images": [
+				"https://uc754e15bf2ffa97245139d95ad4.previews.dropboxusercontent.com/p/thumb/ACy3Wsh6zj_QaTWjIaoz-pO7jf2UXaF3xsbaSbJNVi3YGnW5L-lVJ5nABDNKLefGYbW33VzZxDCfobwZxIeYPHxrWMxlJSQLBG2PM_ouzGbO3Ty-JV89DBjBqbxqVxaDw-ogLzikbaHhDFEUMvdcVrtltfp8MsVR1gfYHarLw7NIIV6wSgBehYf0dPbhruXGWzZPiN_bXPG9tlMkpCkLS5Cn-QvRVaUuiDeJDojbSwtfIZ0vE2rfirS5KcB1i7UQP21zE5MxSTbQQYXqWWwMVY368eOUWnQlmXLLCoin7WZdIuBRD0WbFcWcB-M9ZLZ7F34qX9q0i3McXlYP-v8HNZOW5iMmzAymkDr0dfH4fHNBBQ/p.jpeg",
+				"https://uc6790db5564dd407e159d605762.previews.dropboxusercontent.com/p/thumb/ACzPIxWHpH1-iDIsojzmxDBSIVX54d-afu9QLUiEnMK4uGI7gIWn-vTUTnS9W3ve_wGFBSw3I-yfibZytxLtbiZvIBtSp6Hdpg_c4ba-opj5ph2vuSF5irfAqUSic2BOw34G7dSqmporo12Iz_82Fu4nl3dS50RJmOAkXjWYNyamAjRbm-2moUPbEgAnl418MQVp_dIQ7AOgvHCWMQQVR7jLl1MKwPJeRZxTxv0-H-CPK6rHkbQFuop0j-ob3KyyGRnscw-CRjHAzqqCU9nv-nSaEjPbyPUzBLyr19FfBmqxMfKYZet1pY3GP72VG_wWB7TsoWarBd2u4I89jZ0cYv5TWheCPb6vG8SagXmZww4iFw/p.jpeg"
+			]
+		},
+		{
+			"year": 2025,
+			"style": "40014",
+			"price": "$229.00",
+			"colors": ["HOT PINK", "LIGHT BLUE"],
+			"sizeRange": "0-24",
+			"images": [
+				"https://uc51616351409e1f5703d91e03ea.previews.dropboxusercontent.com/p/thumb/ACy3QkHMXq4AMA9Ez3nz0YD8ZUE1rOzh-InXaAEEiHuDtFLNmVRkM_Mkzs0ffcDb_sggEoieRJjvFvgCq_MCOsUyqpzgARPdqb3DAAbUc7vzPZPgvp8180kznh9gGxlnBycqYMtyRiQpE6EfS2-lpX76M24vll0YWDKwf2hA4Z17Z27bdU_LUdM0Q1BUTrctTw9_fM0oKkeDwcGrFvMwIf2-GIHI768QFCXYWcbfJ4SNrURnellNxjoWN0FKtwyY4GHfqCgOqViNPPbkH3Ii-KMEjJY4rtA1w45_39VIzKvOuaT6TihhKiWJQy5JYTqKAL7Mt9EdhKLf71E9UqtFDHZFSsGGOLUvc_-Oa3JrDXoMZQ/p.jpeg",
+				"https://ucfadd15c4ba77a37da5f0b30191.previews.dropboxusercontent.com/p/thumb/ACxxFqqeeAzU0y96_laDwl1HZklp66Ef6E29-qI_yi_7Sr8adTl6XYLmQ2vbQ6s1HMiej0jsYDO4b14uli9gJR6JQNMrVO4-RGaFck0_i67fvflFNALFlx0acj-JsTc04GM2CkFdia8FXAw3HIF7pc4Q8ZxBaYVp7ewMZZSB9Zud_p-icIvIK7TxHDR2LMVv6bhZGFaWaD0rsrDVKL_GmiPnGs_hRb7aEEKzL9uMZamybzGBe_oe0Iq3IQjWSn04jtukISrr2TtJG2Bv5FoLY-uxvrP55pGh-k5ZMBEKQsBkflXP7MvIa44I2aifGLLfL92FVRI_te1eoWq93VCWh4IRXmTwfEggXxssqERXPjoBAQ/p.jpeg",
+				"https://uc0dc68b603458fbaa6a0e2d5e2a.previews.dropboxusercontent.com/p/thumb/ACznBmmA6KXfexS2ZYKlAR0vB9rzUPe7bSXNqyLEaPHwUMf7SSuiJAiUG_f4DimEvWNmEtaqGwMwaavNnZjRgZ0aFRkXPWebrBW8J7gVM0Np-e-4S9niYC2E1ioKWtj-JwXwubpHzCZKaWOatosn1F2A8VHA1GcgWrmbCcJ_DVLX85K0Xw72Mlv_fIveh9HJibHuD4t9AqcdQshzpml0bbMoCOPeLFBQjrtcHuAp9RqA4M2QpCQEZ_tOWpG_bj3KH1DaHStauCTgEnRU-Zxv9QjNjGVhibeWVE_7Pjhu3lsRsKT7GP3MKZZ2SYek5VVGAoTjccY1GEmniD4qFqqJd8oEFJEQcU4J05G6FQRMTGve1g/p.jpeg"
+			]
+		},
+		{
+			"year": 2025,
+			"style": "40015",
+			"price": "$299.00",
+			"colors": ["GREY/PEAR", "GREY/PERIWINKLE"],
+			"sizeRange": "0-24",
+			"images": [
+				"https://ucd40b5dabbb881814c11f483708.previews.dropboxusercontent.com/p/thumb/ACyXdCBEYBxuhEQeMFm23Bc1301sS9mEySHdEBKj2OlqScxBm4ht4R2VJO8EcwRaEgpoDH7PG1eiw5D_1Q-ZBt0g-P7UI0Z9A1kFdL1FpUVyuwh1Mx2cMS9GA_eDs9vWvUZ8KC0HmjB21c8whvzHGzGtgrIgmPRMKnWRQsh4WTELASbwjUWDinN3dA6Np7wurQEzyhdHyKdKZPEY8oDcjp-8o8_N_Nf26H9zaMpNvSEFscW-5pkS8Sf_y-E1zImNo4JaHH5vw7ckSUsSLKdxtHc0VnYMqeQit3WnzYWTSNISBHJtNPK6LBnul3BU5-2AsE5-4Hh9TJv_7h-nivebix6EhF6XnGIZJ3IKhWVj7ixw_A/p.jpeg",
+				"https://uc9953b3ed9225d9c7d5ef4e50c6.previews.dropboxusercontent.com/p/thumb/ACymXQgJ4q0UnySOS6610miKmEKkbMDuJuDfjpFQIP-c87ad22NqE8dJ3l6YyKZ2JsmVGFDOlJhHy5DQ8zmAFYiMUJRIJ2q8TAXgXT788-mr79oRsyFVFCSc2_kiI4GepcySlTJ8q_dfAKNNC091l4OOGIUUBJnIEDhNtGqeu_KYRSRGviNgJ2GdnVUfmZ1oSjfzqJEPvw2BdG3MM63F_iD184C1BxoUUitfQ2fClCtMr2mNyWVUvmOk5cUoBlfRP65dqZSrQmoJ5EsI2XdFQI-siAmTvqsZEZe4iq6cGoRMR8VUPLIHSyx0pPX3thwoA0vlgkG0cGcPZOFlD-hhXkjh0Sc6dPSs6d47vWWguxQA9Q/p.jpeg",
+				"https://uccdbc6c5099889da57403f033b9.previews.dropboxusercontent.com/p/thumb/ACzJoVu0E_nmoEhXpZDReJurCSfN0GQTWT8N37njX37e4a7n_uDkMbAvDoqwD3dDKItpvnuogaQQAAL6nfkK-Hxw74Sc0AkGhbeJp8rnyZk2avvbofdyIbYUU2pelfBFQPiaOiqmNvNwjG-wx_RIIXc2QeaDvzkWrMKLrKdqmXTx7Rthu8dj8XI5OAarn6ZIpIqwJ4F733alN9MknwvNWSZAa0rJQ5Y7bxH3_Caew7lPCONelux3G4fMI6eZNyYu-MW4m4mO-acC36KX79vCJSRfW1WPXeuxOmWc1kBKuU-NUYaLMcGAk3fLX9I1y8yOVI_LD3DyilY1PKMrLz5fvHKuNcETLz8WuH9kKeJQucpiIw/p.jpeg"
+			]
+		},
+		{
+			"year": 2025,
+			"style": "40016",
+			"price": "$269.00",
+			"colors": ["GOLD", "NAVY/NAVY"],
+			"sizeRange": "0-24",
+			"images": []
+		},
+		{
+			"year": 2025,
+			"style": "40017",
+			"price": "$285.00",
+			"colors": ["ROSEWOOD"],
+			"sizeRange": "0-24H16",
+			"images": []
+		},
+		{
+			"year": 2025,
+			"style": "40018-L",
+			"price": "$279--$289",
+			"colors": ["ROYAL"],
+			"sizeRange": "0-24",
+			"images": []
+		},
+		{
+			"year": 2025,
+			"style": "40020",
+			"price": "$249.00",
+			"colors": ["BLACK", "MAUVE"],
+			"sizeRange": "0-24",
+			"images": []
+		},
+		{
+			"year": 2025,
+			"style": "40021",
+			"price": "$259.00",
+			"colors": ["BLACK", "ROYAL/ROYAL"],
+			"sizeRange": "0-24",
+			"images": []
+		},
+		{
+			"year": 2025,
+			"style": "40023",
+			"price": "$279.00",
+			"colors": ["BLACK", "FUCHSIA"],
+			"sizeRange": "0-24",
+			"images": []
+		},
+		{
+			"year": 2025,
+			"style": "40024",
+			"price": "$249.00",
+			"colors": ["EMERALD", "BLACK"],
+			"sizeRange": "0-24",
+			"images": []
+		},
+		{
+			"year": 2025,
+			"style": "S40101",
+			"price": "$179.00",
+			"colors": ["BLACK", "ROYAL", "RED", "LIGHT BLUE"],
+			"sizeRange": "0-18",
+			"images": []
+		},
+		{
+			"year": 2025,
+			"style": "S40102",
+			"price": "$169.00",
+			"colors": ["LILAC", "ROYAL", "PINK"],
+			"sizeRange": "0-18",
+			"images": []
+		},
+		{
+			"year": 2025,
+			"style": "S40103",
+			"price": "$179.00",
+			"colors": ["ROSEWOOD", "STORMY BLUE"],
+			"sizeRange": "0-18",
+			"images": []
+		},
+		{
+			"year": 2025,
+			"style": "S40104",
+			"price": "$179.00",
+			"colors": ["LIGHT BLUE/IVORY", "BLUSH/IVORY"],
+			"sizeRange": "0-18",
+			"images": []
+		}
+	]
+}
